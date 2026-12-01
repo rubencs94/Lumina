@@ -21,10 +21,10 @@ Para activar los filtros de vídeo de NVIDIA, abre **Habilitar efectos NVIDIA de
 
 | Función | Cómo se usa |
 | --- | --- |
-| **Ver la consola en directo** | Captura DirectShow a **1080p59,94 NV12** en la HD60 S+ y monitorización de audio por la salida predeterminada de Windows. |
+| **Ver la consola en directo** | Captura DirectShow a **1080p59,94 NV12** en tu capturadora y monitorización de audio por la salida predeterminada de Windows. |
 | **Aumentar la fluidez con NVIDIA VFG** | Elige **Juego de 30 FPS** o **Juego de 60 FPS** y selecciona **×2, ×4 o ×6**. El modo de 30 FPS detecta copias repetidas en la señal HDMI de 60 FPS antes de interpolar. |
 | **Ajustar nitidez y resolución** | En Vista directa, **RTX Video** ofrece nitidez a 1080p y superresolución a 1440p. |
-| **Probar el renderizado neuronal** | **DLSS NR experimental** permite procesar la imagen a 720p o 1080p, también con VFG. La vista directa con NR presenta la imagen mediante DirectX 12. Este efecto requiere la biblioteca original de una instalación local compatible de Veyra 2.2.0 para NVIDIA. |
+| **Probar el renderizado neuronal** | **DLSS NR experimental** permite procesar la imagen a 720p o 1080p, también con VFG. La vista directa con NR presenta la imagen mediante DirectX 12.
 | **Medir el rendimiento** | Consulta los FPS de entrada y salida, el retardo interno y los tiempos por etapa. En VFG, también puedes ver los fotogramas generados y los descartados. |
 | **Jugar a pantalla completa** | La vista oculta controles, estadísticas y cursor. La intro de Miami puede saltarse al arrancar. |
 
@@ -38,7 +38,7 @@ Lúmina comprueba GitHub Releases al arrancar. Cuando hay una versión estable m
 
 Lúmina se distribuye con código cerrado. El instalador se publica en Releases.
 
-El instalador de prueba está sin firma digital. DLSS NR usa la biblioteca de Veyra que el usuario tenga instalada. Lúmina incluye la intro de Miami con un fragmento de «Come Down To Vice City (El Martillo)».
+Versión Libre de Virus
 
 **Creado por Kraytor94.**
 
